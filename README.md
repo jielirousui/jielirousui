@@ -1,16 +1,14 @@
-## Hi there 👋
+# Jirui Yang
 
-<!--
-**jielirousui/jielirousui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study mechanical engineering at Sichuan University. I design and prototype robot hardware, and I independently develop and launch apps.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Mobile Robot for Multi-Shape Object Handling](https://github.com/jielirousui/mobile-robot-gripper)**  
+  I designed the mechanical system in SolidWorks, from the mecanum-wheel chassis to the gripper, and worked with the controls team to test the assembled robot.
+- **童画成真 · Drawings to 3D**  
+  I independently built and launched a WeChat mini program that turns children's drawings into 3D models.
+- **[Infrared People Counter](https://github.com/jielirousui/infrared-people-counter)**  
+  An infrared foot-traffic counter with a web dashboard.
+
+Outside the workshop, I’m a Bali Level 1 bartender.
