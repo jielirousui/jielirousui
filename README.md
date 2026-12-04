@@ -1,6 +1,12 @@
+![Welcome to my profile!](assets/welcome.svg)
+
 # 芥粒肉碎
 
 I study mechanical engineering at Sichuan University. I design and prototype robot hardware, and I independently develop and launch apps.
+
+<p align="center">
+  <img src="assets/profile-art.jpg" width="360" alt="Illustrated character against a colorful glitch-art background" />
+</p>
 
 ## Selected projects
 
