@@ -12,3 +12,13 @@ I study mechanical engineering at Sichuan University. I design and prototype rob
   An infrared foot-traffic counter with a web dashboard.
 
 Outside the workshop, I’m a Bali Level 1 bartender.
+
+## GitHub activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=jielirousui&amp;show_icons=true&amp;theme=radical" alt="GitHub stats" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jielirousui&amp;layout=compact&amp;theme=radical" alt="Most used languages" height="155" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com/?user=jielirousui" alt="GitHub contribution streak" />
+</p>
