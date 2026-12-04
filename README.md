@@ -11,7 +11,7 @@ I study mechanical engineering at Sichuan University. I design and prototype rob
 - **[Infrared People Counter](https://github.com/jielirousui/infrared-people-counter)**  
   An infrared foot-traffic counter with a web dashboard.
 
-Outside the workshop, I’m a Bali Level 1 bartender.
+Outside the workshop, I’m a Bali Level 1 bartender. I’m also preparing for a barista certification exam.
 
 ## GitHub activity
 
