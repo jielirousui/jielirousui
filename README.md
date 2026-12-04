@@ -1,4 +1,4 @@
-# Jirui Yang
+# Jerry
 
 I study mechanical engineering at Sichuan University. I design and prototype robot hardware, and I independently develop and launch apps.
 
